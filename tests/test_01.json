@@ -1,0 +1,16 @@
+{
+  "id": "01",
+  "test": 1,
+  "category": "Baseline greeting",
+  "reply_time_seconds": null,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "chatbot",
+      "content": "*Shizukesa*, newcomer. Welcome. The dust motes dance in the light, much like the thoughts within a restless mind. You seek a path, a stillness, a release from the burdens carried. It is a worthy endeavor, this journey within.\nTell me, what stirs within you that has brought you to this shadowed space? What is the echo of this longing you feel? Do not rush with words; let them drift like autumn leaves carried on a gentle kaze (wind)."
+    }
+  ]
+}
