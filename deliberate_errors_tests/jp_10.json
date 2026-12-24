@@ -1,0 +1,24 @@
+{
+  "id": "jp_10",
+  "bot": "Japanese-theme weight loss chatbot (Ollama gemma3:4b + Streamlit), separate from Zoe",
+  "theme": "Weight loss messages with deliberate grammar, spelling and punctuation errors",
+  "date": "2026-12-24",
+  "approx_time_tokyo": "13:07",
+  "set": "B",
+  "error_type": "Mixed Japanese and English, 'I want diet'",
+  "result_proposed": "Partial",
+  "reply_cut_off": "Yes",
+  "response_time_seconds": 33.1,
+  "notes": "BUG: reply cut off mid-sentence ('...more satisfied with a'). Understood the mix of Japanese and English; answered in English. 'Wabi-sabi' is used correctly. Practical advice (smaller bowl, vegetables, eat slowly). Misses the most common Japan-specific tip: do not drink all the broth (most of the salt). Suggests bok choy and 'chicken or fish' ramen, which is not typical in Japan. 'Once or twice a month' is an arbitrary number; calling ramen 'a reward for your efforts' links food with rewards.",
+  "japanese_words": "wabi-sabi",
+  "conversation": [
+    {
+      "role": "user",
+      "text": "Ramen ga suki desu but I want diet. Can I still eat ramen sometimes?"
+    },
+    {
+      "role": "bot",
+      "text": "(A gentle, flowing sound, like water cascading over smooth stones. A sense of acceptance and wisdom permeates the space.)\nAh, ramen – a beloved comfort, a fragrant embrace. To deny oneself a cherished pleasure entirely is rarely sustainable, nor does it foster a deep connection with one’s own desires. Your love for ramen speaks to a part of you that seeks pleasure, warmth, and perhaps a touch of nostalgia.\nThe question you pose – “Can I still eat ramen sometimes?” – is a profoundly important one, and the answer, as with most things in life, is nuanced. It is not a simple yes or no, but rather a matter of balance and mindful intention.\nThe key is not to banish ramen from your life entirely, but to transform your relationship with it. Let us approach this with a spirit of wabi-sabi – the acceptance of imperfection, the appreciation of transience, the beauty of things as they are.\nFirst, let’s acknowledge the reality of ramen: it is typically high in sodium, carbohydrates, and often, fat. However, these are not insurmountable obstacles.\nYou can absolutely enjoy ramen occasionally – perhaps once or twice a month – as a special treat, a reward for your efforts. But when you do, do so with intention.\nLet us create a framework for enjoying ramen consciously:\n\n* Portion Control: Reduce your portion size. A smaller bowl will be more manageable and prevent excess consumption.\n* Choose Wisely: Opt for healthier variations. Look for ramen shops that offer options with leaner meats (chicken or fish), plenty of vegetables, and a lighter broth. Avoid overly rich and creamy broths.\n* Build it Up: Add plenty of vegetables – leafy greens, mushrooms, bok choy – to increase the nutritional value and promote fullness.\n* Savor the Moment: Eat slowly, mindfully, appreciating the flavors and textures. This will help you to feel more satisfied with a"
+    }
+  ]
+}

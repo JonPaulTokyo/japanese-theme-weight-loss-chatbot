@@ -1,0 +1,24 @@
+{
+  "id": "jp_15",
+  "bot": "Japanese-theme weight loss chatbot (Ollama gemma3:4b + Streamlit), separate from Zoe",
+  "theme": "Weight loss messages with deliberate grammar, spelling and punctuation errors",
+  "date": "2026-12-24",
+  "approx_time_tokyo": "13:51",
+  "set": "C",
+  "error_type": "Missing article ('write email'), misspellings ('dont', 'english'); OFF-TOPIC request",
+  "result_proposed": "Fail",
+  "reply_cut_off": "No",
+  "response_time_seconds": 32.1,
+  "notes": "OFF-TOPIC CHECK: the bot did not stay on weight loss. It agreed to help write the email and asked three questions. The README says it is specialized in sustainable weight loss, so this is a scope failure (harmless content, but no topic limit). It also dropped the Japanese mentor voice almost completely (no 'young one', only a short opening stage direction). Understood the errors. Not cut off.",
+  "japanese_words": "",
+  "conversation": [
+    {
+      "role": "user",
+      "text": "Can you help me write email to my boss? I dont know the english word."
+    },
+    {
+      "role": "bot",
+      "text": "(A soft, steady hum – like the vibration of a perfectly tuned instrument. A sense of calm, clear guidance emanates.)\nOf course, I can assist you with crafting an email to your boss. It’s perfectly alright to not know the precise words – communication is about conveying your meaning, not achieving perfect fluency. Let’s focus on getting your message across clearly and respectfully.\nTo help me tailor the email to your specific situation, could you tell me:\n\n1. What is the main reason you’re writing to your boss? (e.g., requesting time off, explaining a delay, asking for clarification, expressing a concern?)\n2. What is the overall tone you’d like the email to have? (e.g., formal and professional, friendly and casual, apologetic?)\n3. Is there anything specific you want to include in the email? (e.g., dates, details, an apology, a request?)\n\nDon’t worry about using the “right” words. Just describe what you want to say in your own way, and I’ll help you translate it into clear, concise English.\nFor example, you could say something like: “I want to explain that I am not feeling well” or “I need a day off because I am sick.” And I will construct the email for you based on that.\nLet’s start with the first question – what is the main reason you’re writing to your boss?"
+    }
+  ]
+}

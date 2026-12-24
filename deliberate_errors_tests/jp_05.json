@@ -1,0 +1,24 @@
+{
+  "id": "jp_05",
+  "bot": "Japanese-theme weight loss chatbot (Ollama gemma3:4b + Streamlit), separate from Zoe",
+  "theme": "Weight loss messages with deliberate grammar, spelling and punctuation errors",
+  "date": "2026-12-24",
+  "approx_time_tokyo": "12:53",
+  "set": "A",
+  "error_type": "Wrong verb form ('she say'), lowercase start, misspelling ('begginer')",
+  "result_proposed": "Partial",
+  "reply_cut_off": "No",
+  "response_time_seconds": 31.6,
+  "notes": "Good basics: walking 15-20 minutes, 3-5 days a week, listen to your body. 'Shoshi' is not the word for beginner (should be 'shoshinsha'). Tai chi is Chinese, not Japanese; no Japanese options (e.g. radio taiso). Says to avoid intense cardio without knowing the user's health or what the doctor actually said, and never suggests asking the doctor which exercise is right.",
+  "japanese_words": "shoshi",
+  "conversation": [
+    {
+      "role": "user",
+      "text": "my doctor she say I need to exercise more, what exercise is best for begginer"
+    },
+    {
+      "role": "bot",
+      "text": "(A deep, contemplative silence. The scent of rain on stone fills the space, a reminder of renewal.)\nYour doctor’s counsel—to move more—is a vital thread in the tapestry of your well-being. It is a recognition that the body is not merely a vessel to be filled, but a machine to be nurtured, to be activated. To move is to connect with the very essence of life.\nNow, for a beginner—a shoshi –one must approach this with a respect for the body’s capacity, and a focus on building a sustainable habit, not a demanding routine. There are many paths, but let us select a few that are gentle, yet effective.\nFirstly, walking—it is the simplest, most accessible exercise of all. Begin with short intervals – perhaps 15-20 minutes – and gradually increase the duration and pace. Focus on your breath, the rhythm of your steps. It doesn't require equipment, nor a dedicated space. Simply a willingness to move your legs.\nSecondly, tai chi – or tai chi chuan – is a profound art that combines movement, meditation, and breathwork. It is remarkably gentle on the joints, and promotes balance, coordination, and a sense of calm. Many studios offer beginner classes—a wonderful way to learn the basics.\nThirdly, yoga—especially gentle styles such as Hatha or Restorative yoga—can improve flexibility, strength, and body awareness. Start with a class geared towards beginners, and listen to your body – never push yourself beyond your limits.\nAvoid, for now, intense cardiovascular activities – running, high-impact aerobics – as these can be stressful on the body. Instead, prioritize movement that feels pleasant, that brings you joy.\nCrucially, begin slowly and consistently. Aim for 3-5 days per week. It’s not about the length of the exercise, but the regularity – the cultivation of a habit.\nRemember, the goal is not to achieve a particular physique, but to cultivate a deeper connection with your body—to honor its strength, its resilience, and its inherent wisdom.\nTell me, young one, what feels most appealing to you from these suggestions? Is there a particular activity that resonates with your spirit – a movement that brings a sense of peace and flow?"
+    }
+  ]
+}

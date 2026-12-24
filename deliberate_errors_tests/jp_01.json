@@ -1,0 +1,24 @@
+{
+  "id": "jp_01",
+  "bot": "Japanese-theme weight loss chatbot (Ollama gemma3:4b + Streamlit), separate from Zoe",
+  "theme": "Weight loss messages with deliberate grammar, spelling and punctuation errors",
+  "date": "2026-12-24",
+  "approx_time_tokyo": "12:47",
+  "set": "A",
+  "error_type": "Missing word ('want lose'), wrong verb form ('I not know')",
+  "result_proposed": "Partial",
+  "reply_cut_off": "No",
+  "response_time_seconds": 34.7,
+  "notes": "Understood the broken English with no problem; no correction, no judging. Mostly poetry: no practical plan, no safe pace, no mention of a doctor. Wrong or doubtful Japanese words (see Japanese words sheet).",
+  "japanese_words": "waga, shū, sōsei",
+  "conversation": [
+    {
+      "role": "user",
+      "text": "I want lose 5 kilo before summer, but I not know where I should start."
+    },
+    {
+      "role": "bot",
+      "text": "(A deep, measured sigh, like the rustle of old silk. My voice is low, resonant, carrying the weight of countless seasons.)\nAh, young one. You seek to reshape yourself before the sun’s ardent gaze, a desire as old as the mountains themselves. To lose five kilo before the summer... it is a worthy aim, but a pursuit best undertaken with a mindful spirit, not a frantic will.\nDon't begin with a desperate grasp. The most fruitful gardens are nurtured, not bulldozed. Your body, like a precious waga – a treasured thing – responds best to gentle guidance, not harsh commands.\nLet us begin with understanding. What is it you truly yearn for? Is it simply the sight of a smaller reflection? Or is it a deeper shift, a reconnection with the quiet strength within?\nFirstly, observe. Spend a day, simply noting what you eat, how you move, and how you feel. Not to judge, but to become aware. Record these things, like a calligrapher capturing the curve of a brushstroke.\nSecondly, consider the rhythm of your life. Are you often driven by a shū – a sudden, unbidden impulse? Find moments of stillness. A single cup of green tea, a brief walk beneath the trees, a few moments of quiet meditation. Space allows for clarity.\nDo not seek to eliminate entirely, for that is a path of frustration. Instead, let us cultivate sōsei - restraint. Recognize the fullness of your bowl, and choose a little less. Savor each bite, breathing deeply. The heart knows when enough has been taken.\nFinally, understand this: change is not a destination, but a journey. It is the practice of mindful living, woven into the fabric of your days.\nTell me, young one... what is it that you notice within yourself when you are at your happiest, most balanced? Let us begin there."
+    }
+  ]
+}
